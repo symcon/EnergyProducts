@@ -6,6 +6,7 @@
             "ident": "series2",
             "name": "series2",
             "guid": "{0AC7C3C0-EE51-C325-1136-12C3FBB8A2D6}",
+            "bundleId": "openwb2.symcon",
             "moduleConfiguration": {
                 "{2E863560-5434-7166-C3F6-111D5D471A43}": {
                     "EVs": {
